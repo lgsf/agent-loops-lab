@@ -1,0 +1,22 @@
+# loop runtime artifacts
+*.log
+**/runners/logs/
+.loop-done
+.heartbeat-stop
+docs/plans/LOOP-LOG.md
+
+# secrets / local config
+.env
+.env.*
+*.local
+
+# dependencies / build
+node_modules/
+dist/
+build/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
